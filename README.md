@@ -36,5 +36,5 @@ Mi trabajo se orienta a resolver problemas complejos de negocio mediante decisio
 ### Contacto Profesional
 
 * **Portafolio y CV:** [damianguidone.github.io/CV-Damian-Guidone](https://github.io)
-* **LinkedIn:** [://linkedin.com](https://www.://linkedin.com)
+* **LinkedIn:** [://linkedin.com](https://www.linkedin.com/in/guidone-damian)
 * **Correo electrónico:** damianguidone@gmail.com
