@@ -1,40 +1,141 @@
 # Damián Guidone
-### Senior Full Stack .NET Developer | Arquitectura de Software & SQL Server Tuning
+### Senior Full Stack Software Developer | .NET | Software Architecture | SQL Server Performance
 
-Desarrollo y evoluciono sistemas core críticos con foco en rendimiento medible, arquitectura sostenible y entrega continua. Cuento con trayectoria en desarrollo de software desde 2009 y más de seis años de experiencia en entornos corporativos de alta exigencia para el sector asegurador en Latinoamérica y servicios públicos.
+Software developer with experience in analysis, design, development, and maintenance of business-critical applications since 2009, including more than six years in corporate environments.
 
-Necochea, Buenos Aires, Argentina (UTC-3) | Disponibilidad inmediata para posiciones remotas
+I specialize in building Full Stack solutions with **C#/.NET, SQL Server, React, and TypeScript**, combining software architecture, database performance optimization, and business process analysis.
 
----
+My experience includes enterprise insurance platforms across Latin America, public service systems, high-volume transactional processes, and custom software solutions.
 
-### Propuesta de Valor y Enfoque Técnico
+I am particularly interested in designing software that solves complex problems, reduces operational overhead, and improves the way development teams work.
 
-Mi trabajo se orienta a resolver problemas complejos de negocio mediante decisiones técnicas fundamentadas y documentadas. Combino el desarrollo backend robusto en el ecosistema .NET con interfaces modernas tipadas y optimización profunda de bases de datos.
-
-* **Arquitectura y Calidad:** Diseño de soluciones bajo principios SOLID, Arquitectura Limpia y Hexagonal, asegurando trazabilidad desde el requerimiento hasta la validación automatizada.
-* **Rendimiento en Datos:** Diagnóstico y optimización de consultas complejas, procedimientos almacenados y planes de ejecución en entornos de producción con alto volumen transaccional.
-* **Entrega Continua:** Implementación de flujos CI/CD donde cada despliegue está respaldado por suites integrales de pruebas automatizadas.
+**Location:** Necochea, Buenos Aires, Argentina (UTC-3)  
+**Availability:** Immediate | Remote positions
 
 ---
 
-### Competencias Principales
+### Technical Focus & Professional Approach
 
-* **Backend y Arquitectura:** C#, .NET Framework, .NET 10, ASP.NET Core Web API, Arquitectura Limpia y Hexagonal, SOLID, Modelado de Dominio.
-* **Frontend:** React, TypeScript, Angular, Vite.
-* **Bases de Datos:** SQL Server (T-SQL, Tuning, Planes de Ejecución), PostgreSQL, Oracle PL/SQL, MongoDB.
-* **DevOps y Herramientas:** GitHub Actions, Azure DevOps (Repos, Pipelines, Releases), Git, Pruebas Automatizadas (Unitarias, Integración, Estrés y E2E).
+My approach to software engineering combines technical rigor, business understanding, and measurable results.
 
----
-
-### Proyectos y Casos de Estudio Destacados
-
-* **[Sistema POS con Arquitectura Hexagonal](https://github.io):** Plataforma Full Stack (.NET 10, React 19, PostgreSQL) estructurada en cuatro capas con 75 casos de uso trazables. Cuenta con más de 780 pruebas automatizadas ejecutadas mediante GitHub Actions como condición obligatoria de entrega.
-* **[Portafolio Profesional y Casos de Estudio](https://github.io):** Documentación detallada sobre evolución de sistemas core multi-aseguradora, digitalización de servicios públicos y optimización de rendimiento en SQL Server.
+- **Software Architecture:** Designing maintainable solutions using Clean Architecture, Hexagonal Architecture, SOLID principles, domain modeling, and established design patterns.
+- **SQL Server Performance Engineering:** Analyzing execution plans, optimizing complex queries and stored procedures, and diagnosing performance issues in high-volume transactional environments.
+- **Full Stack Development:** Building complete applications with robust .NET backends and modern, strongly typed frontend architectures.
+- **Quality Engineering:** Establishing traceability between requirements, implementation, and automated testing.
+- **AI-Assisted Software Engineering:** Designing structured workflows with specialized AI agents, orchestration, technical documentation, and automated validation.
+- **Continuous Delivery:** Implementing CI/CD pipelines and automated quality checks to support reliable software delivery.
 
 ---
 
-### Contacto Profesional
+### Core Technical Skills
 
-* **Portafolio y CV:** [damianguidone.github.io/CV-Damian-Guidone](https://github.io)
-* **LinkedIn:** [://linkedin.com/in/guidone-damian](https://www.linkedin.com/in/guidone-damian)
-* **Correo electrónico:** damianguidone@gmail.com
+**Backend & Software Architecture**
+- C#, .NET Framework, .NET Core, .NET 10
+- ASP.NET Core Web API, REST APIs
+- Clean Architecture, Hexagonal Architecture
+- SOLID, Design Patterns, Domain Modeling
+
+**Frontend Development**
+- React, React 19, TypeScript
+- Angular, JavaScript
+- Vite, HTML5, CSS3
+
+**Databases & Performance**
+- Microsoft SQL Server, T-SQL
+- Query Optimization, Execution Plan Analysis
+- Stored Procedures, Transaction Management
+- PostgreSQL, Oracle PL/SQL, MySQL, MongoDB
+
+**DevOps & Engineering Tools**
+- Git, GitHub
+- GitHub Actions, CI/CD
+- Azure DevOps (Repos, Work Items, Pipelines, Releases)
+- Automated Testing: Unit, Integration, Stress and E2E
+
+**AI-Assisted Development**
+- AI-Assisted Software Engineering
+- Multi-Agent Systems
+- Agent Orchestration
+- Structured Technical Documentation
+- Automated Testing and Validation
+
+---
+
+### Selected Projects & Engineering Work
+
+#### 1. POS System – Hexagonal Architecture
+
+Full Stack business management platform built with **.NET 10, ASP.NET Core Web API, React 19, TypeScript, and PostgreSQL**.
+
+- Four-layer architecture with clear separation of responsibilities.
+- 75 documented and traceable use cases.
+- More than 780 automated tests.
+- Unit, integration, and stress testing.
+- GitHub Actions pipeline with automated validation as a delivery requirement.
+- Domain modeling and SOLID principles.
+- AI-assisted development workflow with specialized agents and structured technical documentation.
+
+#### 2. Developer Productivity & SQL Server Diagnostic Tools
+
+Independent development of utilities designed to reduce repetitive work and improve software engineering workflows.
+
+- SQL Server Trace Analyzer for execution comparison, performance metrics, and bottleneck identification.
+- SQL Cognitive Explorer for database structure analysis and technical documentation.
+- Ticket organization and task management utilities.
+- Test data generation and development automation tools.
+
+#### 3. Professional Portfolio & Technical Case Studies
+
+Documentation and technical analysis covering:
+
+- Enterprise insurance core systems and business process implementation.
+- Public service system development and operational digitalization.
+- SQL Server performance analysis and query optimization.
+- Software architecture and engineering practices.
+
+---
+
+### Professional Experience
+
+**SISTRAN Consultores**  
+Senior Software Developer | August 2023 – November 2026
+
+Development and maintenance of enterprise insurance solutions across Latin America, working with the SISE/SISTRAN ecosystem.
+
+- C#/.NET and SQL Server development.
+- Complex business rules and high-volume processes.
+- Stored procedure optimization and performance diagnostics.
+- Production incident analysis and resolution.
+- REST API integration and maintenance.
+- Technical documentation and business requirements analysis.
+
+Promoted to Senior Developer in January 2025 in recognition of technical impact and autonomy in complex deliveries.
+
+**COOPI – Cooperativa Integral de Servicios Públicos**  
+Software Developer | July 2020 – December 2022
+
+Development of internal systems, mobile applications, database solutions, and operational process automation.
+
+---
+
+### Education & Continuous Learning
+
+- Information Systems Engineering – Universidad Tecnológica Nacional (UTN), 3 years completed.
+- Computer Science – Universidad Nacional de Córdoba (UNC), 2 years completed.
+- Microsoft Foundational C# – freeCodeCamp.
+- AI Development: From Zero to Production – BIG School / MoureDev.
+- Python Introduction and Scientific Python – Universidad Nacional de Córdoba.
+- Additional training – OpenBootcamp and freeCodeCamp.
+
+---
+
+### Contact
+
+- **Portfolio & CV:** [damianguidone.github.io/CV-Damian-Guidone](https://damianguidone.github.io/CV-Damian-Guidone/)
+- **LinkedIn:** [linkedin.com/in/guidone-damian](https://www.linkedin.com/in/guidone-damian)
+- **GitHub:** [github.com/DamianGuidone](https://github.com/DamianGuidone)
+- **Email:** damianguidone@gmail.com
+
+---
+
+*Building software with engineering discipline, measurable performance, and a continuous improvement mindset.*
