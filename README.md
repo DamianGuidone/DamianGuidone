@@ -102,6 +102,14 @@ Documentation and technical analysis covering:
 - SQL Server performance analysis and query optimization.
 - Software architecture and engineering practices.
 
+#### 4. RewindDB – SQL Change Applicator with Rollback
+
+Open-source CLI, API and IDE-like GUI to apply ordered SQL script sets across multiple database engines — and reverse them on demand: impact preview, reversible trial transactions, journal-based traceability, remote change sources (GitHub, Azure DevOps, GitLab, local Git), fully documented Swagger/OpenAPI, and CI quality gates.
+
+- **Repository:** [github.com/DamianGuidone/RewindDB](https://github.com/DamianGuidone/RewindDB)
+- **Project site:** [damianguidone.github.io/RewindDB](https://damianguidone.github.io/RewindDB/)
+- **Documentation wiki:** [github.com/DamianGuidone/RewindDB/wiki](https://github.com/DamianGuidone/RewindDB/wiki)
+
 ---
 
 ### Professional Experience
