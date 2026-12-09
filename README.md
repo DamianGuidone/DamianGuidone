@@ -31,9 +31,16 @@ My approach to software engineering combines technical rigor, business understan
 
 **Backend & Software Architecture**
 - C#, .NET Framework, .NET Core, .NET 10
-- ASP.NET Core Web API, REST APIs
+- ASP.NET Core Web API, REST APIs, Swagger/OpenAPI
+- Python backends: Django, Flask, FastAPI
+- Resilient HTTP integrations with Polly (retry policies for transient failures)
 - Clean Architecture, Hexagonal Architecture
 - SOLID, Design Patterns, Domain Modeling
+
+**Security & Access Control**
+- JWT authentication with BCrypt password hashing
+- MFA TOTP as a second authentication factor
+- Granular role-based permissions per action/resource
 
 **Frontend Development**
 - React, React 19, TypeScript
@@ -48,7 +55,7 @@ My approach to software engineering combines technical rigor, business understan
 
 **DevOps & Engineering Tools**
 - Git, GitHub
-- GitHub Actions, CI/CD
+- GitHub Actions, CI/CD, Docker
 - Azure DevOps (Repos, Work Items, Pipelines, Releases)
 - Automated Testing: Unit, Integration, Stress and E2E
 
@@ -72,6 +79,7 @@ Full Stack business management platform built with **.NET 10, ASP.NET Core Web A
 - More than 780 automated tests.
 - Unit, integration, and stress testing.
 - GitHub Actions pipeline with automated validation as a delivery requirement.
+- JWT authentication (BCrypt), MFA TOTP, and granular role-based permissions.
 - Domain modeling and SOLID principles.
 - AI-assisted development workflow with specialized agents and structured technical documentation.
 
@@ -100,7 +108,7 @@ Documentation and technical analysis covering:
 **SISTRAN Consultores**  
 Senior Software Developer | August 2023 – November 2026
 
-Development and maintenance of enterprise insurance solutions across Latin America, working with the SISE/SISTRAN ecosystem.
+Development and maintenance of enterprise insurance solutions across Latin America.
 
 - C#/.NET and SQL Server development.
 - Complex business rules and high-volume processes.
