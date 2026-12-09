@@ -75,13 +75,14 @@ My approach to software engineering combines technical rigor, business understan
 Full Stack business management platform built with **.NET 10, ASP.NET Core Web API, React 19, TypeScript, and PostgreSQL**.
 
 - Four-layer architecture with clear separation of responsibilities.
-- 75 documented and traceable use cases.
+- 74 documented and traceable use cases.
 - More than 600 automated tests.
 - Unit, integration, and stress testing.
 - GitHub Actions pipeline with automated validation as a delivery requirement.
 - JWT authentication (BCrypt), MFA TOTP, and granular role-based permissions.
 - Domain modeling and SOLID principles.
 - AI-assisted development workflow with specialized agents and structured technical documentation.
+- **Product page (screenshots and downloads):** [damianguidone.github.io/StockControl-Pro-Releases](https://damianguidone.github.io/StockControl-Pro-Releases/) — the source code intentionally remains private; the public page is the entry point to see the application in use.
 
 #### 2. Developer Productivity & SQL Server Diagnostic Tools
 
@@ -109,6 +110,7 @@ Open-source CLI, API and IDE-like GUI to apply ordered SQL script sets across mu
 - **Repository:** [github.com/DamianGuidone/RewindDB](https://github.com/DamianGuidone/RewindDB)
 - **Project site:** [damianguidone.github.io/RewindDB](https://damianguidone.github.io/RewindDB/)
 - **Documentation wiki:** [github.com/DamianGuidone/RewindDB/wiki](https://github.com/DamianGuidone/RewindDB/wiki)
+- **Roadmap:** [RewindDB – Roadmap (GitHub Project)](https://github.com/users/DamianGuidone/projects/9)
 
 ---
 
