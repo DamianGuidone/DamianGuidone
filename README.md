@@ -76,7 +76,7 @@ Full Stack business management platform built with **.NET 10, ASP.NET Core Web A
 
 - Four-layer architecture with clear separation of responsibilities.
 - 75 documented and traceable use cases.
-- More than 780 automated tests.
+- More than 600 automated tests.
 - Unit, integration, and stress testing.
 - GitHub Actions pipeline with automated validation as a delivery requirement.
 - JWT authentication (BCrypt), MFA TOTP, and granular role-based permissions.
@@ -90,6 +90,7 @@ Independent development of utilities designed to reduce repetitive work and impr
 - SQL Server Trace Analyzer for execution comparison, performance metrics, and bottleneck identification.
 - SQL Cognitive Explorer for database structure analysis and technical documentation.
 - Ticket organization and task management utilities.
+- Dailys personal work agenda: periodic polling (every 10 minutes) with Polly retries to external work sources, with in-app notifications.
 - Test data generation and development automation tools.
 
 #### 3. Professional Portfolio & Technical Case Studies
